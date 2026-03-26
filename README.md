@@ -40,7 +40,60 @@ import reactDom from 'eslint-plugin-react-dom'
 
 export default tseslint.config({
   plugins: {
-    // Add the react-x and react-dom plugins
+    // Add the react-x and react-dom plugins# 💬 Random Phrase Generator
+
+A simple web application that generates random phrases for users. Built with React, TypeScript, and Vite.
+
+---
+
+## 🚀 About the Project
+
+This project was developed to practice front-end development using modern tools and to simulate real user interactions.
+
+Users can generate random phrases dynamically through the interface.
+
+---
+
+## 🛠️ Technologies Used
+
+- React  
+- TypeScript  
+- Vite  
+- HTML & CSS  
+
+---
+
+## ⚙️ Features
+
+- Generate random phrases  
+- Interactive UI  
+- Fast and responsive interface  
+
+---
+
+## 🧪 QA Perspective
+
+This project can be used to practice:
+
+- Functional testing  
+- UI validation  
+- Button interaction testing  
+- Edge case testing (e.g., repeated phrases, empty states)  
+- Usability testing  
+
+---
+
+## 📸 Preview
+
+(Add a screenshot here)
+
+---
+
+## 📂 How to Run
+
+```bash
+npm install
+npm run dev
     'react-x': reactX,
     'react-dom': reactDom,
   },
@@ -52,3 +105,12 @@ export default tseslint.config({
   },
 })
 ```
+## 📌 Purpose
+
+This project is part of my journey into Quality Assurance (QA), where I combine development knowledge with a strong focus on software quality and user experience.
+---
+
+## 👩‍💻 Author
+
+Fernanda Marques  
+GitHub: https://github.com/NandaTechLabs
