@@ -113,4 +113,4 @@ This project is part of my journey into Quality Assurance (QA), where I combine 
 ## 👩‍💻 Author
 
 Fernanda Marques  
-GitHub: https://github.com/NandaTechLabs
+GitHub: https://github.com/NandaAtenaTec
