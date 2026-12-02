@@ -35,8 +35,9 @@ function App() {
   ]
 
   function handleSwitchCategory(index: number) {
-    setCategoriaSelecionada(index);
-  }
+  setCategoriaSelecionada(index);
+  setTextoFrase("");
+}
 
   function gerarFrase() {
     let numeroAleatorio = Math.floor(Math.random() * allFrases[categoriaSelecionada].frases.length)
